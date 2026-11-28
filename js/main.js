@@ -44,7 +44,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 let isVoicelinePlaying = false;
 
@@ -62,8 +63,8 @@ const AUDIO_DETAIL = [
                 "思っていたより……気恥ずかしいものですね。"
             ],
             English: [
-                "Hehe.",
-                "This is... more embarrassing than I expected."
+                "Fufu.",
+                "This situation is a bit more embarrassing than I thought it'd be."
             ],
             Chinese: [
                 "呵呵。",
@@ -71,12 +72,13 @@ const AUDIO_DETAIL = [
             ],
             TraditionalChinese: [
                 "呵呵。",
-                "比想象中的……還要讓人害羞呢。"
+                "比想像中……還要害羞呢。"
             ],
             Korean: [
-                "아뇨",
-                "내가 예상했던 것보다 좀 더 곤란해"
-            ]
+                "후후.",
+                "생각했던 것보다…… 부끄러운 일이네요."
+            ],
+            Thai: ["ฮุฮุ","เป็นเรื่องที่น่าอาย กว่าที่คิดอีกนะคะ"]
         }
     },
     {
@@ -86,21 +88,22 @@ const AUDIO_DETAIL = [
                 "どうにも慣れない感覚です。"
             ],
             English: [
-                "Being honest with myself...",
-                "It's a feeling I just can't seem to get used to."
+                "Being honest with oneself...",
+                "I simply can't seem to get used to it."
             ],
             Chinese: [
                 "对自己坦诚相待……",
                 "真是种难以习惯的感觉。"
             ],
             TraditionalChinese: [
-                "對自己坦誠相待……",
-                "真是種難以習慣的感覺。"
+                "對自己坦誠……",
+                "實在是種難以習慣的感覺。"
             ],
             Korean: [
-                "내 자신에게 솔직하게...",
-                "익숙해지지 않는 느낌이야"
-            ]
+                "자신에게, 솔직해진다는 것……",
+                "도저히 익숙해지지 않는 느낌이에요."
+            ],
+            Thai: ["การซื่อสัตย์กับ ความรู้สึกของตัวเอง","เป็นความรู้สึกที่ฉัน ไม่คุ้นเคยเลยค่ะ"]
         }
     },
     {
@@ -110,21 +113,22 @@ const AUDIO_DETAIL = [
                 "私にとって、必要なことだったのだと思います。"
             ],
             English: [
-                "Yes, exactly as you say.",
-                "I believe it was something necessary for me."
+                "Yes. Exactly as you say.",
+                "But to me... It'd seem it was something I really needed."
             ],
             Chinese: [
                 "是的，正如您所说。",
                 "我想这对我而言，是件非常有必要的事情。"
             ],
             TraditionalChinese: [
-                "是的，正如您所說。",
-                "我想這對我而言，是件非常有必要的事情。"
+                "是的，就像您說的一樣。",
+                "我想這對我來說，是必須經歷的過程。"
             ],
             Korean: [
-                "네, 네 말대로요",
-                "제겐 꼭 필요한 것 같아요."
-            ]
+                "네. 말씀하신 대로에요.",
+                "저에게는, 정말로 필요한 일이었나 봐요."
+            ],
+            Thai: ["ค่ะ เป็นอย่างที่ คุณครูว่าเลยค่ะ","แต่สำหรับฉันแล้ว นั่นคือสิ่งที่จำเป็นต้องทำค่ะ"]
         }
     },
     {
@@ -135,9 +139,9 @@ const AUDIO_DETAIL = [
                 "ええ、本当に幸運だったと思っています。"
             ],
             English: [
-                "I've caused you quite a lot of trouble, Sensei.",
-                "Even so, for me to have met you after all—",
-                "Yes, I truly believe I was very fortunate."
+                "In more ways than one, I'm in your debt, Sensei.",
+                "Despite everything, I think meeting you was...",
+                "It was truly a great stroke of luck."
             ],
             Chinese: [
                 "虽然给老师添了不少麻烦，",
@@ -145,15 +149,16 @@ const AUDIO_DETAIL = [
                 "是的，我真的觉得自己非常幸运。"
             ],
             TraditionalChinese: [
-                "雖然給老師添了不少麻煩，",
-                "但即便如此，能與老師相遇的我果然還是——",
-                "是的，我真的覺得自己非常幸運。"
+                "一直以來給老師添了許多麻煩。",
+                "即便如此，與老師相遇的我，果然還是──",
+                "嗯，真的很幸運。"
             ],
             Korean: [
-                "난 널 곤란하게 만들었어, 선생님",
-                "그럼에도 불구하고, 내가 당신을 만났습니다.",
-                "네, 정말 운이 좋았다고 생각합니다."
-            ]
+                "여러모로 실례가 많았습니다. 선생님.",
+                "그렇지만 저는 역시, 선생님을 만나서 정말로",
+                "네. 행운이었다고 생각해요."
+            ],
+            Thai: ["ขออภัยที่รบกวน ในหลายๆ เรื่องเลยนะคะ คุณครู","แต่ฉันก็คิดว่า การได้เจอคุณครู","ค่ะ คือโชคดีของฉัน จริงๆ เลยค่ะ"]
         }
     },
     {
@@ -163,21 +168,22 @@ const AUDIO_DETAIL = [
                 "今この瞬間でさえ、いつかは……。"
             ],
             English: [
-                "Everything flows by, and eventually, I suppose it will all be forgotten.",
-                "Even this very moment, someday..."
+                "Life continues moving ever forward, and some things will be forgotten along the way.",
+                "What happened right now will also, perhaps..."
             ],
             Chinese: [
                 "万物皆会流逝，终有一日会被遗忘的吧。",
                 "哪怕是当下的这一瞬间，迟早也会……"
             ],
             TraditionalChinese: [
-                "萬物皆會流逝，終有一日會被遺忘的吧。",
-                "哪怕是當下的這一瞬間，遲早也會……"
+                "一切都會流逝，總有一天都會被遺忘吧。",
+                "就連現在這個瞬間，總有一天也會……"
             ],
             Korean: [
-                "모든 것이 흐르고, 결국은 모든 것이 잊혀질 것 같습니다.",
-                "이 순간에도 언젠가는..."
-            ]
+                "모든 것은 흘러가고, 어떤 것은 잊히겠죠.",
+                "지금 여기에서 있었던 일도, 어쩌면……."
+            ],
+            Thai: ["ทุกอย่างจะผ่านไป และบางอย่างจะถูกลืมค่ะ","เรื่องที่เคยเกิดขึ้นที่นี่ ก็อาจจะเป็นอย่างนั้นด้วย..."]
         }
     },
     {
@@ -188,9 +194,9 @@ const AUDIO_DETAIL = [
                 "本当に大切なものは、決して失われませんから。"
             ],
             English: [
-                "But, I will remember.",
-                "Even if you were to forget, Sensei.",
-                "Because the things that are truly important will never be lost."
+                "But I will remember.",
+                "Even if you forget, Sensei.",
+                "The really precious memories... They never truly disappear."
             ],
             Chinese: [
                 "但是，我会记得。",
@@ -198,15 +204,16 @@ const AUDIO_DETAIL = [
                 "因为真正珍贵的东西，是绝不会消失的。"
             ],
             TraditionalChinese: [
-                "但是，我會記得。",
-                "即便老師已經遺忘了。",
-                "因為真正珍貴的東西，是絕不會消失的。"
+                "不過，我會記得。",
+                "就算老師忘記了也一樣。",
+                "因為真正重要的事物，是絕對不會消失的。"
             ],
             Korean: [
-                "하지만 내가 기억할 거야",
-                "잊어도 되겠군, 상사",
-                "왜냐하면 진정으로 중요한 것들은 결코 사라지지 않을 것이기 때문입니다."
-            ]
+                "하지만, 저는 기억하겠어요.",
+                "만에 하나 선생님께서 잊으신다고 해도.",
+                "정말로 소중한 것들은, 사라지지 않을 테니까요."
+            ],
+            Thai: ["แต่ฉันจะจดจำไว้ค่ะ","ต่อให้คุณครูจะ บอกว่าลืมไปแล้ว","สิ่งที่ล้ำค่าจะไม่มีวัน เลือนหายไปแน่นอนค่ะ"]
         }
     }
 ];
@@ -318,7 +325,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -492,6 +499,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -505,6 +522,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -514,7 +533,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
