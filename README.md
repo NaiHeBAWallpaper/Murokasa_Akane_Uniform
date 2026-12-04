@@ -1,3 +1,5 @@
+![Murokasa Akane (Uniform) wallpaper preview](assets/loading.jpg)
+
 # Murokasa Akane (Uniform)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
